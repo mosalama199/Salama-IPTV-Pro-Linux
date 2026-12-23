@@ -4,7 +4,7 @@
   "description": "Salama IPTV Pro - Colorful desktop IPTV player for Windows and Linux",
   "desktopName": "com.salama.iptvpro",
   "main": "main.js",
-  "author": "Salama IPTV Pro",
+  "author": "Salama IPTV Pro <support@salama-iptv.local>",
   "license": "UNLICENSED",
   "scripts": {
     "start": "electron .",
